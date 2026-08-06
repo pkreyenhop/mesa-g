@@ -1,0 +1,6 @@
+# compiled binary
+/mesa
+
+# Go build/test artifacts
+*.test
+*.out
